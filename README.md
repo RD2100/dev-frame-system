@@ -3,6 +3,28 @@
 > 活跃写表面：`rd-shadow`、`dsh-plugin-suite-by-rd`（勿与本仓混淆）。  
 > 源仓全文见分支 `history/*`；说明见 [`docs/memorial/README.md`](docs/memorial/README.md)。
 
+## 定位
+
+- 为什么做：AI 编码工具擅长产出代码，但弱在记住产品方向、证明代码确实变好、在漂移之前停手；本仓在工具之上加一层治理与证据层（据下方「Why This Exists」）。
+- 给谁用：已经在用 AI 编码工具，却反复遇到方向没定就动手、各工具上下文割裂、「done」只凭 agent 说法、重复失误沉入聊天记录的使用者（据下方「Who Should Use This」）。
+- 什么算做成：一条受治理的编码入口——界定有界任务、给出可检查的 worker 命令、结果可复盘、可从同一运行续跑；证据通过评审门才算验收（据下方「What It Does」）。
+- 不做什么：本仓是纪念仓，不是可运行编码内核，也不是日常开发主线；不在此继续实现运行时（据 [docs/memorial/README.md](docs/memorial/README.md)）。
+
+## 现在
+
+- 状态：归档（MEMORIAL ONLY）。本仓是 DevFrame 谱系的历史纪念整合树，保留 main 扁平化快照与 `history/*` 源仓 tip 快照；不再作为开发主线，仓内也不再写运行时。
+- 谁替代：活跃写表面是 `rd-shadow`、`dsh-plugin-suite-by-rd`（见 [docs/memorial/README.md](docs/memorial/README.md)）；本仓与 devframe-control-plane / dev-frame-opencode / dsh-devframe 等同代仓的后继关系仓内无据，待确认。
+- 历史去哪看：源仓全文见 `history/*` 分支；已用 subtree 抽入的全文树在 `archive/*-full/`（见 [docs/memorial/README.md](docs/memorial/README.md)）。
+- 下一步：无（纪念仓不再排期）；如需在该谱系上继续开发，转到上面的活跃写表面。
+- 已知坑：部分 `history/*` 分支 tip 因当时 OAuth token 缺 `workflow` scope 被剥离过 `.github/workflows`，源仓本身未改；体积过大的源仓只以 `history/*` 分支留存，未抽入 `archive/`（据 [docs/memorial/README.md](docs/memorial/README.md)）。
+
+## 入口
+
+- 时间线：[docs/时间线.md](docs/时间线.md)
+- 资料索引：[docs/资料索引.md](docs/资料索引.md)
+- 运行/验证：[docs/status/release-readiness.md](docs/status/release-readiness.md)（仓内记录的发布验证范围；本纪念仓未运行构建/测试）
+- 关键文档：[AGENTS.md](AGENTS.md) · [docs/memorial/README.md](docs/memorial/README.md) · [docs/status/HANDOFF.md](docs/status/HANDOFF.md)
+
 <p align="center">
   <img src="docs/assets/devframe-system-banner.svg" alt="devframe-system: web AI as an external brain" width="100%" />
 </p>
